@@ -1,0 +1,19 @@
+{
+  "name": "skillforge-social",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx apps/api/src/index.ts",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/cors": "^10.0.0",
+    "bcryptjs": "^3.0.2",
+    "esbuild": "^0.25.4",
+    "fastify": "^5.3.3",
+    "jsonwebtoken": "^9.0.2",
+    "tsx": "^4.20.3",
+    "zod": "^3.24.3"
+  }
+}
